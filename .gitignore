@@ -1,0 +1,8 @@
+# 编译产物
+*.exe
+*.obj
+*.o
+
+# 程序运行生成的日志
+sensor_log.txt
+sensor_monitor/sensor_log.txt
